@@ -1,0 +1,50 @@
+{
+  "slug": "hazelnut",
+  "shortName": "Hazelnut",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "pack": "200 ml × 6 pack",
+  "description": "Ready-to-drink cold brew with a toasted hazelnut flavor. Try it chilled with a splash of oat milk.",
+  "price": 570,
+  "mrp": 640,
+  "benefits": [
+    "Ready to drink",
+    "Toasted hazelnut flavor",
+    "Six individually sealed bottles"
+  ],
+  "ingredients": "Filtered water, roasted Arabica coffee, hazelnut extract (contains tree nuts).",
+  "serve": "Chill before opening and pour over ice. Add milk or oat milk to taste. Keep refrigerated and finish within 7 days of opening.",
+  "faqs": [
+    {
+      "question": "Does this contain nuts?",
+      "answer": "Yes. It contains hazelnut extract and is not suitable for people with a tree nut allergy."
+    },
+    {
+      "question": "How should I store it?",
+      "answer": "Keep refrigerated at 2–6°C and finish within 7 days of opening."
+    },
+    {
+      "question": "What does it taste like?",
+      "answer": "It has a smooth coffee base and a toasted hazelnut finish."
+    },
+    {
+      "question": "When will my order arrive?",
+      "answer": "Orders ship in 1–2 business days. Delivery generally takes 3–7 business days, depending on your pin code."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Maya",
+      "rating": 5,
+      "text": "I make a quick iced latte with this and oat milk."
+    },
+    {
+      "author": "Ishaan",
+      "rating": 4,
+      "text": "The hazelnut comes through without hiding the coffee."
+    }
+  ],
+  "heading": "Hazelnut Cold Brew",
+  "tastingNotes": "Toasted hazelnut · mellow roast",
+  "image": "/images/hazelnut.webp",
+  "imageAlt": "Daily Brew hazelnut cold brew bottle"
+}

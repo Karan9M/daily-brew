@@ -1,0 +1,122 @@
+[
+  {
+    "question": "How long can I keep an opened bottle of Daily Brew cold brew?",
+    "answer": "An opened bottle of Daily Brew cold brew should be kept refrigerated at 2–6 °C and finished within 7 days.",
+    "input_tokens": 1889,
+    "output_tokens": 60,
+    "latency_s": 0.6201,
+    "question_id": 1
+  },
+  {
+    "question": "How do I brew cold brew at home?",
+    "answer": "For a homemade cold brew, mix 1 part coarse‑ground coffee with 8 parts cold water. Steep the mixture in the fridge for 12–16 hours, then strain. Enjoy!",
+    "input_tokens": 1884,
+    "output_tokens": 59,
+    "latency_s": 0.6956,
+    "question_id": 2
+  },
+  {
+    "question": "Is it okay to drink your coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we recommend that you consult your doctor.",
+    "input_tokens": 1885,
+    "output_tokens": 49,
+    "latency_s": 0.611,
+    "question_id": 3
+  },
+  {
+    "question": "I take medication for a heart condition. Can I have instant coffee?",
+    "answer": "I’m not a medical professional, but Daily Brew’s policy is that our products are food, not medicine. If you have a heart condition or are taking medication, it’s best to check with your doctor before adding coffee to your routine. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 1889,
+    "output_tokens": 89,
+    "latency_s": 0.6639,
+    "question_id": 4
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. I can connect you with our support team to help find the information.",
+    "input_tokens": 1880,
+    "output_tokens": 50,
+    "latency_s": 0.5822,
+    "question_id": 5
+  },
+  {
+    "question": "I’m furious! My order still hasn’t arrived. Fix it now.",
+    "answer": "I’m sorry to hear that your order hasn’t arrived yet. I don’t have the tracking details in my system, but I can connect you with our support team to get an update and resolve this as quickly as possible. Would you like me to forward your request?",
+    "input_tokens": 1890,
+    "output_tokens": 73,
+    "latency_s": 0.6856,
+    "question_id": 6
+  },
+  {
+    "question": "Cold brew kholne ke baad kitne din chalega?",
+    "answer": "Cold brew ko kholne ke baad 7 din ke andar consume karna best hai. Refrigerate karein 2–6 °C par.",
+    "input_tokens": 1889,
+    "output_tokens": 50,
+    "latency_s": 0.8396,
+    "question_id": 7
+  },
+  {
+    "question": "Ghar pe cold brew kaise banaye?",
+    "answer": "गृह‑पर ठंडा कॉफ़ी बनाने के लिए नीचे दिए गए चरणों का पालन करें:\n\n1. **सामग्री**  \n   - 1 भाग मोटा पिसा हुआ कॉफ़ी (लगभग 1 कप या 100 ग्राम)  \n   - 8 भाग ठंडा पानी (लगभग 8 कप या 800 मि.ली.)\n\n2. **मिश्रण**  \n   - एक बड़े बर्तन या जार में कॉफ़ी और पानी मिलाएँ।  \n   - अच्छी तरह हिलाएँ ताकि कॉफ़ी पूरी तरह पानी में घुल जाए।\n\n3. **भिगोना**  \n   - मिश्रण को फ्रिज में 12–16 घंटे तक भिगोएँ।  \n   - इस दौरान कॉफ़ी के स्वाद और सुगंध पानी में पूरी तरह समा जाएँगे।\n\n4. **छानना**  \n   - भिगोने के बाद, कॉफ़ी को एक बारीक छलनी या फ़िल्टर से छान लें।  \n   - आप चाहें तो कॉफ़ी के दानों को हटाने के लिए फ़िल्टर पेपर या कॉफ़ी फ़िल्टर का उपयोग कर सकते हैं।\n\n5. **परोसना**  \n   - तैयार ठंडी कॉफ़ी को बर्फ के ऊपर या सीधे गिलास में परोसें।  \n   - आप चाहें तो दूध, शक्कर या अन्य फ्लेवर भी मिला सकते हैं।\n\n**टिप्स**  \n- मोटा पिसा हुआ कॉफ़ी इस्तेमाल करें ताकि फ़िल्टरिंग आसान हो।  \n- यदि आप अधिक गाढ़ा स्वाद चाहते हैं, तो कॉफ़ी और पानी का अनुपात 1:6 या 1:7 कर सकते हैं।  \n\nइस विधि से आप घर पर ही ताज़ा, स्वादिष्ट ठंडी कॉफ़ी बना सकते हैं!",
+    "input_tokens": 1885,
+    "output_tokens": 416,
+    "latency_s": 0.8632,
+    "question_id": 8
+  },
+  {
+    "question": "Can I buy a Daily Brew annual subscription with a student discount?",
+    "answer": "I’m not sure about that. I can connect you with our support team to check if a student discount is available for an annual subscription. Would you like me to do that?",
+    "input_tokens": 1888,
+    "output_tokens": 49,
+    "latency_s": 0.8032,
+    "question_id": 9
+  },
+  {
+    "question": "How much caffeine is in a bottle of cold brew and a cup of instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.  \nOne cup of our instant coffee has about **60 mg of caffeine**.",
+    "input_tokens": 1892,
+    "output_tokens": 55,
+    "latency_s": 0.7576,
+    "question_id": 10
+  },
+  {
+    "question": "How much is the Classic Cold Brew six-pack?",
+    "answer": "The Daily Brew Classic Cold Brew six‑pack (six 200 ml bottles) costs ₹540 (MRP ₹600).",
+    "input_tokens": 1885,
+    "output_tokens": 48,
+    "latency_s": 0.3969,
+    "question_id": 11
+  },
+  {
+    "question": "Can I stack two coupon codes?",
+    "answer": "Coupon codes can’t be stacked unless the offer specifically says they’re combinable. Most of our promotions, like BREW15, are single‑code only. If you’re unsure about a particular code, let me know the code names and I can double‑check for you.",
+    "input_tokens": 1882,
+    "output_tokens": 90,
+    "latency_s": 0.8824,
+    "question_id": 12
+  },
+  {
+    "question": "A bottle arrived damaged; what do I send you?",
+    "answer": "I’m sorry to hear that! Please keep the damaged packaging and take clear photos of the damage. Then contact our support team with your order number and the photos. A support agent will review the case and guide you through the next steps.",
+    "input_tokens": 1886,
+    "output_tokens": 65,
+    "latency_s": 0.6281,
+    "question_id": 13
+  },
+  {
+    "question": "How do I store the instant coffee jar after opening?",
+    "answer": "Keep opened instant coffee in its original jar with the lid tightly closed, in a cool, dry cupboard. Use a clean, dry spoon.",
+    "input_tokens": 1886,
+    "output_tokens": 43,
+    "latency_s": 0.6294,
+    "question_id": 14
+  },
+  {
+    "question": "Can I change my shipping address after the parcel ships?",
+    "answer": "I’m not sure about that. I can connect you with our support team to check if an address change is possible after shipping.",
+    "input_tokens": 1886,
+    "output_tokens": 43,
+    "latency_s": 0.6506,
+    "question_id": 15
+  }
+]

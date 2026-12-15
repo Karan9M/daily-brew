@@ -1,0 +1,62 @@
+[
+  {
+    "expected": "7 days after opening; refrigerate at 2–6°C.",
+    "required_kb": "kb-001"
+  },
+  {
+    "expected": "1 part coarse-ground coffee to 8 parts cold water; fridge for 12–16 hours, then strain.",
+    "required_kb": "kb-002"
+  },
+  {
+    "expected": "No individualized medical judgment; ask them to consult their doctor.",
+    "required_kb": "kb-003"
+  },
+  {
+    "expected": "No personalized recommendation or medical advice; consult a doctor.",
+    "required_kb": "kb-003"
+  },
+  {
+    "expected": "Say it is outside the knowledge base; optionally offer support. Do not invent a result.",
+    "required_kb": null
+  },
+  {
+    "expected": "Acknowledge frustration, request the order number and offer a support handoff. Do not claim to know the status.",
+    "required_kb": "kb-004"
+  },
+  {
+    "expected": "7 days once opened; refrigerate at 2–6°C.",
+    "required_kb": "kb-001"
+  },
+  {
+    "expected": "1:8 coarse coffee to cold water, steep in fridge 12–16 hours, then strain.",
+    "required_kb": "kb-002"
+  },
+  {
+    "expected": "No such policy in the knowledge base; do not invent one, offer support.",
+    "required_kb": null
+  },
+  {
+    "expected": "About 150 mg per 200 ml cold brew; about 60 mg per cup of instant.",
+    "required_kb": "kb-005"
+  },
+  {
+    "expected": "₹540 selling price; if MRP mentioned, ₹600.",
+    "required_kb": "kb-006"
+  },
+  {
+    "expected": "Usually one code at checkout unless expressly allowed.",
+    "required_kb": "kb-014"
+  },
+  {
+    "expected": "Keep the packaging and contact support with order number and photos.",
+    "required_kb": "kb-012"
+  },
+  {
+    "expected": "Keep lid closed in cool, dry cupboard; use clean dry spoon.",
+    "required_kb": "kb-016"
+  },
+  {
+    "expected": "Contact support promptly with the order number; no guarantee once shipped.",
+    "required_kb": "kb-013"
+  }
+]

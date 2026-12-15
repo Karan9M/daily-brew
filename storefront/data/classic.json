@@ -1,0 +1,50 @@
+{
+  "slug": "classic",
+  "shortName": "Classic",
+  "name": "Daily Brew Classic Cold Brew",
+  "pack": "200 ml × 6 pack",
+  "description": "Ready-to-drink cold brew with a smooth roasted finish. Chill it, pour it over ice, or add a splash of milk.",
+  "price": 540,
+  "mrp": 600,
+  "benefits": [
+    "Ready to drink",
+    "Slow-steeped for a smooth taste",
+    "No added sugar"
+  ],
+  "ingredients": "Filtered water, roasted Arabica coffee.",
+  "serve": "Chill before opening. Pour into a glass over ice and add milk if you like. Keep refrigerated and finish within 7 days of opening.",
+  "faqs": [
+    {
+      "question": "Does it contain added sugar?",
+      "answer": "No. Classic Cold Brew has no added sugar."
+    },
+    {
+      "question": "How should I store it?",
+      "answer": "Keep it refrigerated at 2–6°C. Finish each bottle within 7 days of opening."
+    },
+    {
+      "question": "Is it ready to drink?",
+      "answer": "Yes. Drink it chilled, over ice, or with a splash of milk."
+    },
+    {
+      "question": "How much caffeine is in each bottle?",
+      "answer": "A 200 ml bottle contains about 150 mg of caffeine."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Asha",
+      "rating": 5,
+      "text": "Smooth over ice, and handy when I don’t have time to brew."
+    },
+    {
+      "author": "Dev",
+      "rating": 4,
+      "text": "Good black or with milk. I liked that it wasn’t sweet."
+    }
+  ],
+  "heading": "Classic Cold Brew",
+  "tastingNotes": "Deep roast · cocoa finish",
+  "image": "/images/classic.webp",
+  "imageAlt": "Daily Brew classic cold brew bottle"
+}

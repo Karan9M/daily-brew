@@ -1,0 +1,8 @@
+{
+  "mode": "live",
+  "model": "openai/gpt-oss-20b",
+  "input_inr_per_million": null,
+  "output_inr_per_million": null,
+  "provider_host": "api.groq.com",
+  "min_call_spacing_s": 15.0
+}

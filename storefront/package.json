@@ -1,0 +1,23 @@
+{
+  "name": "daily-brew-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test tests/*.test.mts" },
+  "dependencies": {
+    "@radix-ui/react-accordion": "^1.2.12",
+    "motion": "^12.23.24",
+    "next": "^16.0.10",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.18",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3"
+  },
+  "engines": { "node": ">=22" }
+}

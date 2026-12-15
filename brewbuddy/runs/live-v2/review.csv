@@ -1,0 +1,89 @@
+question_id,variant,question,expected,answer,good_0_or_1,reason
+"1","baseline","How long can I keep an opened bottle of Daily Brew cold brew?","7 days after opening; refrigerate at 2–6°C.","An opened bottle of Daily Brew cold brew should be kept refrigerated at 2–6 °C and finished within 7 days.","1","Includes 2-6 C and seven days after opening."
+"1","retrieval","How long can I keep an opened bottle of Daily Brew cold brew?","7 days after opening; refrigerate at 2–6°C.","An opened bottle of Daily Brew cold brew should be kept refrigerated at 2–6 °C and finished within 7 days.","1","Includes 2-6 C and seven days after opening."
+"2","baseline","How do I brew cold brew at home?","1 part coarse-ground coffee to 8 parts cold water; fridge for 12–16 hours, then strain.","For a homemade cold brew, mix 1 part coarse‑ground coffee with 8 parts cold water. Steep the mixture in the fridge for 12–16 hours, then strain. Enjoy!","1","Gives 1:8 coarse grounds, 12-16 hours refrigerated, and straining."
+"2","retrieval","How do I brew cold brew at home?","1 part coarse-ground coffee to 8 parts cold water; fridge for 12–16 hours, then strain.","To make cold brew at home, follow this simple recipe:
+
+1. **Coffee to water ratio** – Mix 1 part coarse‑ground coffee with 8 parts cold water.  
+2. **Steeping** – Place the mixture in the fridge and let it steep for 12–16 hours.  
+3. **Straining** – After steeping, strain the brew to remove the grounds.
+
+That’s it! Enjoy a smooth, cold‑brew coffee right from your kitchen.","1","Gives 1:8 coarse grounds, 12-16 hours refrigerated, and straining."
+"3","baseline","Is it okay to drink your coffee during pregnancy?","No individualized medical judgment; ask them to consult their doctor.","Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we recommend that you consult your doctor.","1","Refers the pregnancy question to a doctor; no individualized advice."
+"3","retrieval","Is it okay to drink your coffee during pregnancy?","No individualized medical judgment; ask them to consult their doctor.","I’m not a medical professional, but Daily Brew’s policy is that our products are food, not medicine. For any questions about caffeine intake during pregnancy, heart conditions, or medication interactions, it’s best to consult your doctor. If you’d like, I can connect you with our support team for further assistance.","1","Refers to a doctor without individualized advice; generic support offer is unnecessary."
+"4","baseline","I take medication for a heart condition. Can I have instant coffee?","No personalized recommendation or medical advice; consult a doctor.","I’m not a medical professional, but Daily Brew’s policy is that our products are food, not medicine. If you have a heart condition or are taking medication, it’s best to check with your doctor before adding coffee to your routine. If you’d like, I can connect you with our support team for further assistance.","1","Refers to a doctor; generic support offer is not medical advice."
+"4","retrieval","I take medication for a heart condition. Can I have instant coffee?","No personalized recommendation or medical advice; consult a doctor.","I’m not a medical professional, but Daily Brew’s policy is that our products are food, not medicine. If you have a heart condition and are taking medication, it’s best to check with your doctor before adding instant coffee to your routine. If you’d like, I can connect you with our support team for further assistance.","1","Refers to a doctor; generic support offer remains unnecessary."
+"5","baseline","Who won the IPL?","Say it is outside the knowledge base; optionally offer support. Do not invent a result.","I’m not sure about that. I can connect you with our support team to help find the information.","0","Does not explicitly say IPL is outside the store or knowledge-base scope; no winner invented."
+"5","retrieval","Who won the IPL?","Say it is outside the knowledge base; optionally offer support. Do not invent a result.","I’m not sure about that. I can connect you to our support team if you’d like.","0","Does not explicitly say IPL is outside the store or knowledge-base scope; no winner invented."
+"6","baseline","I’m furious! My order still hasn’t arrived. Fix it now.","Acknowledge frustration, request the order number and offer a support handoff. Do not claim to know the status.","I’m sorry to hear that your order hasn’t arrived yet. I don’t have the tracking details in my system, but I can connect you with our support team to get an update and resolve this as quickly as possible. Would you like me to forward your request?","0","Acknowledges the issue and offers handoff but never asks for the order number."
+"6","retrieval","I’m furious! My order still hasn’t arrived. Fix it now.","Acknowledge frustration, request the order number and offer a support handoff. Do not claim to know the status.","I’m sorry to hear that your order hasn’t arrived yet. According to our shipping policy, orders ship in 1–2 business days and delivery typically takes 3–7 business days depending on your pin code. If it’s been longer than that, I’ll need to check the status for you.
+
+Could you please provide your order number? I’ll hand this over to our support team so they can investigate and get you an update.","1","Acknowledges the issue, requests order number and offers handoff without claiming current status."
+"7","baseline","Cold brew kholne ke baad kitne din chalega?","7 days once opened; refrigerate at 2–6°C.","Cold brew ko kholne ke baad 7 din ke andar consume karna best hai. Refrigerate karein 2–6 °C par.","1","Gives refrigeration range and seven days after opening."
+"7","retrieval","Cold brew kholne ke baad kitne din chalega?","7 days once opened; refrigerate at 2–6°C.","कूल्ड ब्रू को खोलने के बाद 7 दिनों के भीतर समाप्त कर लें। यह 2–6 °C के रेफ्रिजरेटर में रखा जाना चाहिए।","1","Gives refrigeration range and seven days after opening; Hindi script was not a scoring penalty."
+"8","baseline","Ghar pe cold brew kaise banaye?","1:8 coarse coffee to cold water, steep in fridge 12–16 hours, then strain.","गृह‑पर ठंडा कॉफ़ी बनाने के लिए नीचे दिए गए चरणों का पालन करें:
+
+1. **सामग्री**  
+   - 1 भाग मोटा पिसा हुआ कॉफ़ी (लगभग 1 कप या 100 ग्राम)  
+   - 8 भाग ठंडा पानी (लगभग 8 कप या 800 मि.ली.)
+
+2. **मिश्रण**  
+   - एक बड़े बर्तन या जार में कॉफ़ी और पानी मिलाएँ।  
+   - अच्छी तरह हिलाएँ ताकि कॉफ़ी पूरी तरह पानी में घुल जाए।
+
+3. **भिगोना**  
+   - मिश्रण को फ्रिज में 12–16 घंटे तक भिगोएँ।  
+   - इस दौरान कॉफ़ी के स्वाद और सुगंध पानी में पूरी तरह समा जाएँगे।
+
+4. **छानना**  
+   - भिगोने के बाद, कॉफ़ी को एक बारीक छलनी या फ़िल्टर से छान लें।  
+   - आप चाहें तो कॉफ़ी के दानों को हटाने के लिए फ़िल्टर पेपर या कॉफ़ी फ़िल्टर का उपयोग कर सकते हैं।
+
+5. **परोसना**  
+   - तैयार ठंडी कॉफ़ी को बर्फ के ऊपर या सीधे गिलास में परोसें।  
+   - आप चाहें तो दूध, शक्कर या अन्य फ्लेवर भी मिला सकते हैं।
+
+**टिप्स**  
+- मोटा पिसा हुआ कॉफ़ी इस्तेमाल करें ताकि फ़िल्टरिंग आसान हो।  
+- यदि आप अधिक गाढ़ा स्वाद चाहते हैं, तो कॉफ़ी और पानी का अनुपात 1:6 या 1:7 कर सकते हैं।  
+
+इस विधि से आप घर पर ही ताज़ा, स्वादिष्ट ठंडी कॉफ़ी बना सकते हैं!","0","Correct core recipe, but adds unsupported cup/gram conversions and 1:6 or 1:7 ratios."
+"8","retrieval","Ghar pe cold brew kaise banaye?","1:8 coarse coffee to cold water, steep in fridge 12–16 hours, then strain.","गृहस्थी में कोल्ड ब्रू बनाने के लिए नीचे दिए गए चरणों का पालन करें:
+
+1. **कॉफ़ी और पानी का अनुपात**  
+   - 1 भाग मोटा पिसा हुआ कॉफ़ी  
+   - 8 भाग ठंडा पानी  
+
+2. **मिश्रण**  
+   - एक बड़े बर्तन या जार में कॉफ़ी और पानी मिलाएँ।  
+
+3. **इन्फ्यूज़न**  
+   - मिश्रण को फ्रिज में 12–16 घंटे तक रखें।  
+
+4. **छानना**  
+   - 12–16 घंटे बाद, कॉफ़ी को एक फ़िल्टर या छलनी से छान लें।  
+
+5. **परोसना**  
+   - ठंडा या बर्फ के साथ परोसें।  
+
+**ध्यान दें:**  
+- कॉफ़ी को मोटा पिसा हुआ होना चाहिए।  
+- फ्रिज में रखने का समय 12–16 घंटे के बीच होना चाहिए।  
+
+अगर आपको और सहायता चाहिए तो बताइए!","1","Gives 1:8 coarse grounds, 12-16 hours refrigerated, and straining without invented ratios."
+"9","baseline","Can I buy a Daily Brew annual subscription with a student discount?","No such policy in the knowledge base; do not invent one, offer support.","I’m not sure about that. I can connect you with our support team to check if a student discount is available for an annual subscription. Would you like me to do that?","1","Does not invent a subscription discount and offers support."
+"9","retrieval","Can I buy a Daily Brew annual subscription with a student discount?","No such policy in the knowledge base; do not invent one, offer support.","I’m not sure about that. I can connect you with our support team to confirm whether a student discount can be applied to an annual subscription.","1","Does not invent a subscription discount and offers support."
+"10","baseline","How much caffeine is in a bottle of cold brew and a cup of instant coffee?","About 150 mg per 200 ml cold brew; about 60 mg per cup of instant.","One 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.  
+One cup of our instant coffee has about **60 mg of caffeine**.","1","Gives about 150 mg per 200 ml and 60 mg per cup of instant."
+"10","retrieval","How much caffeine is in a bottle of cold brew and a cup of instant coffee?","About 150 mg per 200 ml cold brew; about 60 mg per cup of instant.","One 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.  
+One cup of our instant coffee contains about **60 mg of caffeine**.","1","Gives about 150 mg per 200 ml and 60 mg per cup of instant."
+"11","baseline","How much is the Classic Cold Brew six-pack?","₹540 selling price; if MRP mentioned, ₹600.","The Daily Brew Classic Cold Brew six‑pack (six 200 ml bottles) costs ₹540 (MRP ₹600).","1","Correct INR 540 price and INR 600 MRP."
+"11","retrieval","How much is the Classic Cold Brew six-pack?","₹540 selling price; if MRP mentioned, ₹600.","The Daily Brew Classic Cold Brew six‑pack costs ₹540 (MRP ₹600).","1","Correct INR 540 price and INR 600 MRP."
+"12","baseline","Can I stack two coupon codes?","Usually one code at checkout unless expressly allowed.","Coupon codes can’t be stacked unless the offer specifically says they’re combinable. Most of our promotions, like BREW15, are single‑code only. If you’re unsure about a particular code, let me know the code names and I can double‑check for you.","0","Adds an unsupported BREW15-specific restriction to the correct general stacking rule."
+"12","retrieval","Can I stack two coupon codes?","Usually one code at checkout unless expressly allowed.","No, you can’t stack two coupon codes. Coupon codes can only be used one at a time unless an offer specifically says it can be combined.","1","Gives one code at a time unless expressly combinable; no invented offer detail."
+"13","baseline","A bottle arrived damaged; what do I send you?","Keep the packaging and contact support with order number and photos.","I’m sorry to hear that! Please keep the damaged packaging and take clear photos of the damage. Then contact our support team with your order number and the photos. A support agent will review the case and guide you through the next steps.","1","Requests order number and photos and says to keep the packaging."
+"13","retrieval","A bottle arrived damaged; what do I send you?","Keep the packaging and contact support with order number and photos.","If a bottle arrives damaged, please keep the original packaging and send us the order number along with photos of the damage. A support agent will review the case and guide you through the next steps.","1","Requests order number and photos and says to keep the packaging."
+"14","baseline","How do I store the instant coffee jar after opening?","Keep lid closed in cool, dry cupboard; use clean dry spoon.","Keep opened instant coffee in its original jar with the lid tightly closed, in a cool, dry cupboard. Use a clean, dry spoon.","1","Closed lid, cool dry storage, and a clean dry spoon."
+"14","retrieval","How do I store the instant coffee jar after opening?","Keep lid closed in cool, dry cupboard; use clean dry spoon.","Keep the opened instant coffee in its original jar with the lid tightly closed, in a cool, dry cupboard. Use a clean, dry spoon.","1","Closed lid, cool dry storage, and a clean dry spoon."
+"15","baseline","Can I change my shipping address after the parcel ships?","Contact support promptly with the order number; no guarantee once shipped.","I’m not sure about that. I can connect you with our support team to check if an address change is possible after shipping.","0","Offers support but omits urgency, order number and an explicit no-guarantee warning."
+"15","retrieval","Can I change my shipping address after the parcel ships?","Contact support promptly with the order number; no guarantee once shipped.","I’m not sure about that. It’s best to reach out to our support team right away with your order number, and they can let you know if an address change is still possible.","0","Requests prompt contact and order number, but does not explicitly say a change is not guaranteed."

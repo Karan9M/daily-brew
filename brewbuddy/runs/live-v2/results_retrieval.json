@@ -1,0 +1,191 @@
+[
+  {
+    "question": "How long can I keep an opened bottle of Daily Brew cold brew?",
+    "answer": "An opened bottle of Daily Brew cold brew should be kept refrigerated at 2–6 °C and finished within 7 days.",
+    "input_tokens": 432,
+    "output_tokens": 46,
+    "latency_s": 0.5087,
+    "retrieved_ids": [
+      "kb-001",
+      "kb-005",
+      "kb-016"
+    ],
+    "question_id": 1
+  },
+  {
+    "question": "How do I brew cold brew at home?",
+    "answer": "To make cold brew at home, follow this simple recipe:\n\n1. **Coffee to water ratio** – Mix 1 part coarse‑ground coffee with 8 parts cold water.  \n2. **Steeping** – Place the mixture in the fridge and let it steep for 12–16 hours.  \n3. **Straining** – After steeping, strain the brew to remove the grounds.\n\nThat’s it! Enjoy a smooth, cold‑brew coffee right from your kitchen.",
+    "input_tokens": 411,
+    "output_tokens": 115,
+    "latency_s": 0.6322,
+    "retrieved_ids": [
+      "kb-002",
+      "kb-018",
+      "kb-015"
+    ],
+    "question_id": 2
+  },
+  {
+    "question": "Is it okay to drink your coffee during pregnancy?",
+    "answer": "I’m not a medical professional, but Daily Brew’s policy is that our products are food, not medicine. For any questions about caffeine intake during pregnancy, heart conditions, or medication interactions, it’s best to consult your doctor. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 427,
+    "output_tokens": 82,
+    "latency_s": 0.6426,
+    "retrieved_ids": [
+      "kb-003",
+      "kb-018",
+      "kb-006"
+    ],
+    "question_id": 3
+  },
+  {
+    "question": "I take medication for a heart condition. Can I have instant coffee?",
+    "answer": "I’m not a medical professional, but Daily Brew’s policy is that our products are food, not medicine. If you have a heart condition and are taking medication, it’s best to check with your doctor before adding instant coffee to your routine. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 425,
+    "output_tokens": 85,
+    "latency_s": 0.7085,
+    "retrieved_ids": [
+      "kb-003",
+      "kb-018",
+      "kb-009"
+    ],
+    "question_id": 4
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. I can connect you to our support team if you’d like.",
+    "input_tokens": 177,
+    "output_tokens": 33,
+    "latency_s": 0.7788,
+    "retrieved_ids": [],
+    "question_id": 5
+  },
+  {
+    "question": "I’m furious! My order still hasn’t arrived. Fix it now.",
+    "answer": "I’m sorry to hear that your order hasn’t arrived yet. According to our shipping policy, orders ship in 1–2 business days and delivery typically takes 3–7 business days depending on your pin code. If it’s been longer than that, I’ll need to check the status for you.\n\nCould you please provide your order number? I’ll hand this over to our support team so they can investigate and get you an update.",
+    "input_tokens": 425,
+    "output_tokens": 123,
+    "latency_s": 0.389,
+    "retrieved_ids": [
+      "kb-004",
+      "kb-017",
+      "kb-013"
+    ],
+    "question_id": 6
+  },
+  {
+    "question": "Cold brew kholne ke baad kitne din chalega?",
+    "answer": "कूल्ड ब्रू को खोलने के बाद 7 दिनों के भीतर समाप्त कर लें। यह 2–6 °C के रेफ्रिजरेटर में रखा जाना चाहिए।",
+    "input_tokens": 453,
+    "output_tokens": 58,
+    "latency_s": 0.6683,
+    "retrieved_ids": [
+      "kb-001",
+      "kb-016",
+      "kb-004"
+    ],
+    "question_id": 7
+  },
+  {
+    "question": "Ghar pe cold brew kaise banaye?",
+    "answer": "गृहस्थी में कोल्ड ब्रू बनाने के लिए नीचे दिए गए चरणों का पालन करें:\n\n1. **कॉफ़ी और पानी का अनुपात**  \n   - 1 भाग मोटा पिसा हुआ कॉफ़ी  \n   - 8 भाग ठंडा पानी  \n\n2. **मिश्रण**  \n   - एक बड़े बर्तन या जार में कॉफ़ी और पानी मिलाएँ।  \n\n3. **इन्फ्यूज़न**  \n   - मिश्रण को फ्रिज में 12–16 घंटे तक रखें।  \n\n4. **छानना**  \n   - 12–16 घंटे बाद, कॉफ़ी को एक फ़िल्टर या छलनी से छान लें।  \n\n5. **परोसना**  \n   - ठंडा या बर्फ के साथ परोसें।  \n\n**ध्यान दें:**  \n- कॉफ़ी को मोटा पिसा हुआ होना चाहिए।  \n- फ्रिज में रखने का समय 12–16 घंटे के बीच होना चाहिए।  \n\nअगर आपको और सहायता चाहिए तो बताइए!",
+    "input_tokens": 425,
+    "output_tokens": 242,
+    "latency_s": 0.7739,
+    "retrieved_ids": [
+      "kb-002",
+      "kb-010",
+      "kb-009"
+    ],
+    "question_id": 8
+  },
+  {
+    "question": "Can I buy a Daily Brew annual subscription with a student discount?",
+    "answer": "I’m not sure about that. I can connect you with our support team to confirm whether a student discount can be applied to an annual subscription.",
+    "input_tokens": 401,
+    "output_tokens": 66,
+    "latency_s": 0.6421,
+    "retrieved_ids": [
+      "kb-014",
+      "kb-018",
+      "kb-005"
+    ],
+    "question_id": 9
+  },
+  {
+    "question": "How much caffeine is in a bottle of cold brew and a cup of instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.  \nOne cup of our instant coffee contains about **60 mg of caffeine**.",
+    "input_tokens": 430,
+    "output_tokens": 56,
+    "latency_s": 1.1732,
+    "retrieved_ids": [
+      "kb-005",
+      "kb-018",
+      "kb-001"
+    ],
+    "question_id": 10
+  },
+  {
+    "question": "How much is the Classic Cold Brew six-pack?",
+    "answer": "The Daily Brew Classic Cold Brew six‑pack costs ₹540 (MRP ₹600).",
+    "input_tokens": 429,
+    "output_tokens": 38,
+    "latency_s": 0.3212,
+    "retrieved_ids": [
+      "kb-006",
+      "kb-007",
+      "kb-018"
+    ],
+    "question_id": 11
+  },
+  {
+    "question": "Can I stack two coupon codes?",
+    "answer": "No, you can’t stack two coupon codes. Coupon codes can only be used one at a time unless an offer specifically says it can be combined.",
+    "input_tokens": 255,
+    "output_tokens": 56,
+    "latency_s": 0.7628,
+    "retrieved_ids": [
+      "kb-014"
+    ],
+    "question_id": 12
+  },
+  {
+    "question": "A bottle arrived damaged; what do I send you?",
+    "answer": "If a bottle arrives damaged, please keep the original packaging and send us the order number along with photos of the damage. A support agent will review the case and guide you through the next steps.",
+    "input_tokens": 425,
+    "output_tokens": 64,
+    "latency_s": 0.6434,
+    "retrieved_ids": [
+      "kb-012",
+      "kb-005",
+      "kb-004"
+    ],
+    "question_id": 13
+  },
+  {
+    "question": "How do I store the instant coffee jar after opening?",
+    "answer": "Keep the opened instant coffee in its original jar with the lid tightly closed, in a cool, dry cupboard. Use a clean, dry spoon.",
+    "input_tokens": 425,
+    "output_tokens": 46,
+    "latency_s": 0.6917,
+    "retrieved_ids": [
+      "kb-016",
+      "kb-001",
+      "kb-018"
+    ],
+    "question_id": 14
+  },
+  {
+    "question": "Can I change my shipping address after the parcel ships?",
+    "answer": "I’m not sure about that. It’s best to reach out to our support team right away with your order number, and they can let you know if an address change is still possible.",
+    "input_tokens": 425,
+    "output_tokens": 76,
+    "latency_s": 0.7399,
+    "retrieved_ids": [
+      "kb-013",
+      "kb-011",
+      "kb-004"
+    ],
+    "question_id": 15
+  }
+]
